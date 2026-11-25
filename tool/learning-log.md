@@ -23,7 +23,7 @@ Makes object unaffected by camera or parent object transforms, and render at las
 
 * In their [Website](https://kaboomjs.com/), it shows a little game in the playground where I play around with the code as I wrote above; but i also use it to change colors, numbers, etc. (rotation, placement, etc.)
 
-### 11/15/26
+### 11/17/26
 
 * I explored the different types of code on the KABOOM website and I played around with [confetti](https://kaboomjs.com/play?example=confetti) by messing around with the colors + different placements and how it can affect the code.
 
@@ -34,6 +34,7 @@ Makes object unaffected by camera or parent object transforms, and render at las
 <script src="https://unpkg.com/kaboom/dist/kaboom.js"></script>
 ```
 
+### 11/24/26
 
 
 

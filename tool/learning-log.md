@@ -36,7 +36,11 @@ Makes object unaffected by camera or parent object transforms, and render at las
 
 ### 11/24/26
 
-
+* I started looking through different games that would also use KABOOM formatted code and js. :This caused me to find popular games like cookie-clicker.
+  
+*  While looking on Kaboom.js, I noticed that I can also include things like a loading screen which I also want to incorporate into my game.
+  
+*  As I’ve stated in my previous log, I want to add “confetti” into my simulator; which is what I’m trying to figure out when/ how to add it ( this just means that I’m wondering if I should add if after a user picks a certain icon OR finishes making their ice cream ).
 
 <!-- 
 * Links you used today (websites, videos, etc)

@@ -41,7 +41,7 @@ Makes object unaffected by camera or parent object transforms, and render at las
 
 * I reffered to KABOOM.js [`children`](https://kaboomjs.com/play?example=children), since it shows many different icons/images together.
 
-
+![alt text](image.png)
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc

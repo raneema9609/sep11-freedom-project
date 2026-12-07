@@ -35,7 +35,11 @@ Makes object unaffected by camera or parent object transforms, and render at las
 ```
 
 ### 11/24/26
+* After knowing what I wanted to make, I started looking though different images online to incorporate into my code; reffering back to KABOOM.js for how to write my code.
 
+* I had lots of trouble trying to add my image / "icon" since my code was glitching half the time.
+
+* I reffered to KABOOM.js [`children`](https://kaboomjs.com/play?example=children), since it shows many different icons/images together.
 
 
 <!-- 
